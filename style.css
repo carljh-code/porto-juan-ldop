@@ -1,0 +1,172 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    background: linear-gradient(145deg, #f5f7fe 0%, #e9eef5 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+}
+
+.profile-card {
+    max-width: 820px;
+    width: 100%;
+    background: white;
+    border-radius: 2rem;
+    box-shadow: 0 25px 45px -12px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    transition: transform 0.2s;
+}
+
+.profile-card:hover {
+    transform: translateY(-4px);
+}
+
+.nav-menu {
+    padding: 1.5rem 2rem 0.5rem 2rem;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.nav-links {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1rem;
+    color: #1e2b3c;
+    padding: 0.5rem 0;
+    transition: color 0.2s;
+    position: relative;
+}
+
+.nav-links li a::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0%;
+    height: 2.5px;
+    background: #4f46e5;
+    transition: width 0.25s;
+}
+
+.nav-links li a:hover {
+    color: #4f46e5;
+}
+
+.nav-links li a:hover::after {
+    width: 100%;
+}
+
+/* Area foto profil - DIPUSATKAN (CENTER) */
+.photo-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 1.8rem auto 0.5rem auto; /* auto untuk horizontal center */
+}
+
+.profile-photo {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 4px solid white;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    background: #eef2ff;
+}
+
+.profile-photo:hover {
+    transform: scale(1.02);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+.profile-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.content-info {
+    padding: 1.5rem 2rem 3rem;
+    text-align: center;
+}
+
+.name-block {
+    margin-bottom: 2rem;
+}
+
+.label-name {
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: #4b5563;
+    margin-bottom: 0.6rem;
+}
+
+.student-name {
+    font-size: 2.6rem;
+    font-weight: 700;
+    background: linear-gradient(135deg, #1e293b, #2d3a4e);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.nim-block {
+    margin-top: 1rem;
+}
+
+.label-nim {
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: #4b5563;
+    margin-bottom: 0.4rem;
+}
+
+.student-nim {
+    font-size: 1.8rem;
+    font-weight: 700;
+    font-family: monospace;
+    background: #eef2ff;
+    display: inline-block;
+    padding: 0.25rem 1rem;
+    border-radius: 60px;
+    letter-spacing: 1px;
+}
+
+.divider-light {
+    width: 70px;
+    height: 3px;
+    background: linear-gradient(90deg, #c7d2fe, #818cf8);
+    margin: 1.5rem auto 0;
+    border-radius: 4px;
+}
+
+.attribution-note {
+    text-align: center;
+    font-size: 0.75rem;
+    color: #9ca3af;
+    padding: 0.8rem 1rem 1.2rem;
+    border-top: 1px solid #f0f2f8;
+}
+
+/* Responsif */
+@media (max-width: 600px) {
+    .student-name { font-size: 1.9rem; }
+    .student-nim { font-size: 1.4rem; }
+    .nav-links { gap: 1.2rem; }
+    .profile-photo { width: 100px; height: 100px; }
+}
